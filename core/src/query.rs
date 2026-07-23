@@ -159,7 +159,7 @@ impl ExpandQuery {
     pub fn no_links() -> Self {
         Self {
             expand_expression: ".".to_string(),
-            levels: None,
+            levels: Some(1),
         }
     }
 
